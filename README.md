@@ -1,4 +1,6 @@
-# React + TypeScript + Vite
+# mentorship
+
+This project is based on the React + TypeScript + Vite starter template.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
