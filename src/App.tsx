@@ -3,9 +3,17 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import StudentDashboard from './pages/StudentDashboard'
 
 function App() {
   const [count, setCount] = useState(0)
+
+  const path = window.location.pathname
+
+  if (path === '/student_dashboard') {
+    return <StudentDashboard />
+  }
+
 
   return (
     <>
